@@ -4,6 +4,7 @@ plugins {
 
 android {
     namespace = "com.github.fgiax.firstapp"
+    buildToolsVersion = "36.1.0"
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -20,8 +21,9 @@ android {
     }
 
     buildTypes {
-	// уменьшить размер
-        isMinifyEnabled = true
+        release {
+            isMinifyEnabled = true
+        }
     }
 
     compileOptions {
